@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Chatbot Rumah Sakit</title>
+
+  <!-- CSS -->
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+  <!-- FONT -->
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+</head>
+
+<body>
+
+  <div class="chat-container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <div>
+
+        <!-- LOGO -->
+        <div class="logo-area">
+
+          <img
+            src="logo.png"
+            alt="Logo Rumah Sakit"
+          >
+
+          <div>
+
+            <h2>Chatbot RS</h2>
+
+            <p>Melayani 24 Jam</p>
+
+          </div>
+
+        </div>
+
+        <!-- MENU -->
+        <div class="menu">
+
+          <button
+            onclick="quickQuestion('Informasi layanan rumah sakit')"
+          >
+            🏥 Informasi
+          </button>
+
+          <button
+            onclick="quickQuestion('Jadwal dokter hari ini')"
+          >
+            👨‍⚕️ Dokter
+          </button>
+
+          <button
+            onclick="quickQuestion('Cara pendaftaran pasien')"
+          >
+            📝 Pendaftaran
+          </button>
+
+          <button
+            onclick="quickQuestion('Informasi IGD rumah sakit')"
+          >
+            🚑 IGD
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- FOOTER -->
+      <div class="sidebar-footer">
+
+        <h3>IGD 24 JAM</h3>
+
+        <p>(021) 12345678</p>
+
+        <small>
+          Siap melayani pasien setiap waktu
+        </small>
+
+      </div>
+
+    </div>
+
+    <!-- CHAT CONTENT -->
+    <div class="chat-content">
+
+      <!-- HEADER -->
+      <div class="chat-header">
+
+        <div class="header-left">
+
+          <img
+            src="logo.png"
+            alt="Logo"
+          >
+
+          <div>
+
+            <h2>Rumah Sakit</h2>
+
+            <p>Asisten Virtual AI</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CHAT BOX -->
+      <div id="chat-box">
+
+        <div class="bot-message">
+
+          Halo 👋<br><br>
+
+          Saya adalah chatbot Rumah Sakit.<br>
+
+          Ada yang bisa saya bantu hari ini?
+
+        </div>
+
+      </div>
+
+      <!-- INPUT -->
+      <div class="chat-input">
+
+        <input
+          type="text"
+          id="message"
+          placeholder="Ketik pertanyaan..."
+        >
+
+        <button onclick="sendMessage()">
+          Kirim
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
